@@ -1,0 +1,13 @@
+Route: Salah al-Din Road
+Status: Open for civilian movement south of Wadi Gaza.
+Checkpoints: IDF checkpoint near Netzarim junction (Expect severe delays, facial recognition in place).
+Warnings: Do not carry large bags. Proceed only during daylight hours (08:00 - 16:00).
+
+Route: Al-Rashid Coastal Road
+Status: Partially open, subject to sudden closures.
+Checkpoints: Multiple military checkpoints present.
+Warnings: Road heavily damaged in northern sections. Suitable for foot traffic mostly.
+
+Safe Corridor: Salah al-Din Road from Deir al-Balah to Rafah
+Status: Currently deemed the primary evacuation route for civilians moving south.
+Warnings: Avoid movement after dark. Look out for unexploded ordnance (UXO) off the paved road.

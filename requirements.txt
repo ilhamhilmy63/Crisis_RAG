@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-core
+chromadb
+sentence-transformers
+streamlit
+groq
+langchain-groq
+deep-translator
+python-dotenv
+beautifulsoup4
+requests
+pypdf

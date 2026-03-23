@@ -1,0 +1,19 @@
+Shelter Location: UNRWA Khan Younis Training Centre
+Capacity: 5000 individuals
+Current Status: Overcrowded, operating at 150% capacity
+Contact Info: +970-59-1234567 (WhatsApp available)
+Operating Hours: 24/7 (registration desk opens 08:00 - 16:00)
+Amenities: Basic medical clinic, water station, one daily hot meal.
+
+Shelter Location: Rafah Central School (UN Relief)
+Capacity: 3000 individuals
+Current Status: Operating at 90% capacity
+Contact Info: +970-59-7654321
+Operating Hours: 24/7
+Amenities: Tents in courtyard, clean drinking water, pediatric care on Tuesdays.
+
+Shelter Location: Gaza City Al-Shifa Hospital Surroundings
+Capacity: N/A (Makeshift)
+Current Status: Severe overcrowding, urgent medical supplies needed.
+Contact Info: Contact local Red Crescent
+Operating Hours: 24/7 emergency only.
